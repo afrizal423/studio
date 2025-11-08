@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "avatar-lucia",
+      "description": "Avatar for Lucia",
+      "imageUrl": "https://images.unsplash.com/photo-1610655507808-a59293f4e332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjU3MzY3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-jane",
+      "description": "Avatar for Jane Doe",
+      "imageUrl": "https://images.unsplash.com/photo-1598625873873-52f9aefd7d9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYyNDk0NDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "avatar-john",
+      "description": "Avatar for John Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI1MzE0Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-emily",
+      "description": "Avatar for Emily Jones",
+      "imageUrl": "https://images.unsplash.com/photo-1529232356377-57971f020a94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwcm9maWxlfGVufDB8fHx8MTc2MjU3MjgzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person profile"
+    },
+    {
+      "id": "post-header-1",
+      "description": "Capsule wardrobe header",
+      "imageUrl": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXBzdWxlJTIwd2FyZHJvYmV8ZW58MHx8fHwxNzYyNTg1NDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "capsule wardrobe"
+    },
+    {
+      "id": "post-header-2",
+      "description": "Second-hand fashion header",
+      "imageUrl": "https://images.unsplash.com/photo-1634133118645-74a2adf44170?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2aW50YWdlJTIwZmFzaGlvbnxlbnwwfHx8fDE3NjI1MzI1MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage fashion"
+    },
+    {
+      "id": "post-header-3",
+      "description": "Sustainable fashion brands header",
+      "imageUrl": "https://images.unsplash.com/photo-1643286131725-5e0ad3b3ca02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdXN0YWluYWJsZSUyMGZhc2hpb258ZW58MHx8fHwxNzYyNTA4NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable fashion"
+    },
+    {
+      "id": "post-header-4",
+      "description": "Person dressed for a formal event",
+      "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3JtYWwlMjBldmVudHxlbnwwfHx8fDE3NjI1ODU0OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "formal event"
+    }
+  ]
 }
